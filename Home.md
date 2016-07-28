@@ -5,3 +5,4 @@ To begin, what is Pokelyzer exactly? Well, basically it's a database. It depends
 In the other pages of this wiki, we'll walk through how to get it up and running. This is meant to be understood by beginners to data analysis that have some experience running their own web server, but not a ton of experience setting up databases. If you want to be really helpful, submit a pull request with recommended additions (same goes for typos).
 
 * [Ubuntu Setup Instructions](https://github.com/Brideau/pokelyzer/wiki/Ubuntu-Setup-Instructions)
+* [Windows Setup Instructions](https://github.com/Brideau/pokelyzer/wiki/Windows-Setup-Instructions)
