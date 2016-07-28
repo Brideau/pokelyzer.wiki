@@ -1,0 +1,5 @@
+ - [**Getting Started**](https://github.com/Brideau/pokelyzer/wiki/Getting-Started)
+  - [Ubuntu Setup](https://github.com/Brideau/pokelyzer/wiki/Ubuntu-Setup-Instructions)
+  - [Windows Setup](https://github.com/Brideau/pokelyzer/wiki/Windows-Setup-Instructions)
+ - **Using with Tableau**
+  - [Mapping](https://github.com/Brideau/pokelyzer/wiki/Mapping-with-Tableau)
