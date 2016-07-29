@@ -113,7 +113,7 @@ the top that imports .customLog to import our new function:
     from .customLog import printPokemon, logPokemonDb
 
 Finally, find the `parse_map()` function in models.py, and
-`putlogPokemonDb(p)` just under where it says `printPokemon(...)` in the
+put `logPokemonDb(p)` just under where it says `printPokemon(...)` in the
 cell loop. This will call our function any time a Pokemon is found.
 
 
