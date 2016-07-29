@@ -2,7 +2,7 @@
 
 ## Database Setup
 
-First, of course, you'll need a server of some kind. Pokelyzer should run on any operating system that runs PostgreSQL, but these instructions will be for Ubuntu because that's what I have handy. If you just want to run it locally to see how it works, try [this mac client](http://postgresapp.com/) or [this multi-os client](http://www.enterprisedb.com/products-services-training/pgdownload) Postgres/PostGIS installation steps below.
+First, of course, you'll need a server of some kind. Pokelyzer should run on any operating system that runs PostgreSQL, but these instructions will be for Ubuntu because that's what I have handy. If you just want to run it locally to see how it works, try [this mac client](http://postgresapp.com/) or [this multi-os client](http://www.enterprisedb.com/products-services-training/pgdownload) Postgres/PostGIS and skip installation steps below (but not the configuration ones).
 
 Before you do anything, you need to make sure your system locale is correct or else you'll get errors later accepting the names of Pokemon with symbols in their name (damn you Nidoran♂). Run these three lines in your terminal to avoid this:
 
