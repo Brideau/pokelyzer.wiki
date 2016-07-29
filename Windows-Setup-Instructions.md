@@ -57,15 +57,9 @@ Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you cr
 In the repository (where Windows users have extracted the Pokemon Go Map
 files, go into the pogom directory and find the utils.py file. In the
 `get_args()` function, after all the add_argument lines, add one more
-for --pokel-pass as shown here (just copy and paste the new lines):
+for --pokel-pass as shown here, just above `parser.set_defaults(DEBUG=False)` (just copy and paste the new lines):
 
-    def get_args():
-    
-        [A bunch of stuff]
-
-        parser.add_argument('-t', '--threads', help='Number of search threads', required=False, type=int, default=5, dest='num_threads')
-        parser.add_argument('--pokel-pass', help='Password for Pokelizer database')
-        parser.set_defaults(DEBUG=False)
+    parser.add_argument('--pokel-pass', help='Password for Pokelizer database')
 
 This will allow us to pass in our database password when we start PokemonGo-Map so that we don't need to store a record of it.
 
