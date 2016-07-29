@@ -12,7 +12,7 @@
 
  - Next open “PgAdmin III” from “All Programs”. On “Login Roles” right click and select “New Login Role”. In “Role name” type “pokemon_go_role” then select “Role privileges” along the top. Make sure all available check boxes are selected on this time then select “OK”.
 
- - On “Databases” right click and select “New Database…”. In name type “pokemon_go” and select the owner as “pokemon_go_role”.
+ - On “Databases” right click and select “New Database…”. In name type “pokemon_go” and select the owner as “pokemon_go_role”. Go to the definition tab and for "Encoding" select UTF8.
 
  - Right click the newly created database and select “Restore…” Download the [pokemon_go_db_backup.tar file](https://github.com/Brideau/pokelyzer/raw/master/pokemon_go_db_backup.tar) from the [Pokelyzer Github repo](<https://github.com/Brideau/pokelyzer>).
 
