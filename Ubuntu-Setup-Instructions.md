@@ -104,7 +104,7 @@ In the repository, go into the `pogom` directory and find the `utils.py` file. I
         parser.add_argument('--pokel-era', help='Current Migration Era',type=int, default=2)
         
 
-This will allow us to pass in our database password when we start PokemonGo-Map so that we don't need to store a record of it.
+This will allow us to pass in our database password when we start PokemonGo-Map so that we don't need to store a record of it. It will also label all the data with the current "Era", which is a period of time between major Pokemon Go changes, like the rearranging of all the nests that happened on July 29th.
 
 Next, go to the file `customLog.py` in the `pogom` directory. At the top, add a line to import the `psycopg2` and `random` libraries:
 
@@ -187,7 +187,7 @@ Finally, find the `parse_map()` function in `models.py`, and put `logPokemonDb(p
 
 Now if you save everything and run the PokemonGo-Map server with the `--pokel-pass` parameter, it should start logging everything to your database!
 
-    python runserver.py -a ptc -u [YOUR USERNAME] -p [YOUR PASS] -l "45.95845 -66.662327" -st 25 -H 0.0.0.0 --gmaps-key [YOUR GOOGLE MAPS KEY] --pokel-pass "[YOUR DB PASSWORD]"
+    python runserver.py -a ptc -u [YOUR USERNAME] -p [YOUR PASS] -l "45.95845 -66.662327" -st 25 -H 0.0.0.0 -k [YOUR GOOGLE MAPS KEY] --pokel-pass "[YOUR DB PASSWORD]" --pokel-era "2"
 
 If you go back into pgAdmin, right click the `spotted_pokemon` table and view the top 100 rows of data, you should see it being populated!
 
