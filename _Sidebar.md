@@ -3,3 +3,4 @@
   - [Windows Setup](https://github.com/Brideau/pokelyzer/wiki/Windows-Setup-Instructions)
  - **Using with Tableau**
   - [Mapping](https://github.com/Brideau/pokelyzer/wiki/Mapping-with-Tableau)
+  - [Dimensions and Online Hosting](https://github.com/Brideau/pokelyzer/wiki/Dimensions-and-Online-Hosting)
