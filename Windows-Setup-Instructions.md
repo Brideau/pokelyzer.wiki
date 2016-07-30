@@ -55,13 +55,18 @@ Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you cr
 ***Editing the Pokemon Go Map files to add to the Pokelyzer Database***
 
 In the repository (where Windows users have extracted the Pokemon Go Map
-files, go into the pogom directory and find the utils.py file. In the
-`get_args()` function, after all the add_argument lines, add one more
-for --pokel-pass as shown here, just above `parser.set_defaults(DEBUG=False)` (just copy and paste the new lines):
+files, go into the pogom directory and find the utils.py file. 
 
-    parser.add_argument('--pokel-pass', help='Password for Pokelizer database')
+In the `get_args()` function, after all the add_argument lines, add two more for `--pokel-pass` and `--pokel-era` as shown here:
 
-This will allow us to pass in our database password when we start PokemonGo-Map so that we don't need to store a record of it.
+    def get_args():
+    
+        [A bunch of stuff]
+
+        parser.add_argument('--pokel-pass', help='Password for Pokelizer database')
+        parser.add_argument('--pokel-era', help='Current Migration Era',type=int, default=2)
+
+This will allow us to pass in our database password when we start PokemonGo-Map so that we don't need to store a record of it. It will also label all the data with the current "Era", which is a period of time between major Pokemon Go changes, like the rearranging of all the nests that happened on July 29th.
 
 Next, go to the file customLog.py in the pogom directory. At the top, add a line to import the psycopg2 and random libraries:
 
