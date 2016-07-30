@@ -100,7 +100,7 @@ In the repository, go into the `pogom` directory and find the `utils.py` file. I
     
         [A bunch of stuff]
 
-        parser.add_argument('--pokel-pass', help='Password for Pokelizer database')
+        parser.add_argument('--pokel-pass', help='Password for Pokelyzer database')
         parser.add_argument('--pokel-era', help='Current Migration Era',type=int, default=2)
         
 
