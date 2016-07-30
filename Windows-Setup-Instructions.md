@@ -89,6 +89,7 @@ in the database. The database itself is equipped with triggers that
 automatically update all of the remaining columns not listed near the
 bottom of this function.
 
+
     def logPokemonDb(p):
         pokemon_id = int(p['pokemon_data']['pokemon_id'])
         pokemon_name = get_pokemon_name(str(pokemon_id)).lower()
@@ -107,8 +108,11 @@ bottom of this function.
         longitude_jittered = longitude + (random.gauss(0, 0.3) - 0.15) * 0.0005
         latitude_jittered = latitude + (random.gauss(0, 0.3) - 0.15) * 0.0005
 
-        query =  "INSERT INTO spotted_pokemon (name, encounter_id, last_modified_time, time_until_hidden_ms, hidden_time_unix_s, hidden_time_utc, spawnpoint_id, longitude, latitude, pokemon_id, longitude_jittered, latitude_jittered) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s);"
-        data = (pokemon_name, encounter_id, last_modified_time, time_until_hidden_ms, hidden_time_unix_s, hidden_time_utc, spawnpoint_id, longitude, latitude, pokemon_id, longitude_jittered, latitude_jittered)
+        pokemon_go_era = args.pokel_era
+
+        query =  "INSERT INTO spotted_pokemon (name, encounter_id, last_modified_time, time_until_hidden_ms, hidden_time_unix_s, hidden_time_utc, spawnpoint_id, longitude, latitude, pokemon_id, longitude_jittered, latitude_jittered, pokemon_go_era) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s) ON CONFLICT (encounter_id) DO UPDATE SET last_modified_time = EXCLUDED.last_modified_time, time_until_hidden_ms = EXCLUDED.time_until_hidden_ms, hidden_time_unix_s = EXCLUDED.hidden_time_unix_s, hidden_time_utc = EXCLUDED.hidden_time_utc;"
+
+        data = (pokemon_name, encounter_id, last_modified_time, time_until_hidden_ms, hidden_time_unix_s, hidden_time_utc, spawnpoint_id, longitude, latitude, pokemon_id, longitude_jittered, latitude_jittered, pokemon_go_era)
 
         cursor.execute(query, data)
    
