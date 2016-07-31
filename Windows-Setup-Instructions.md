@@ -30,11 +30,10 @@
 
  - Create a Pokemon Club account [on their official website](https://www.pokemon.com/us/pokemon-trainer-club/login) to be used by the program to search for Pokemon. This generally shouldn't be the same as your main Trainer account you personally use. As of 7/21/2016 this page is unavailable most of the time, refresh the page every 5-10 minutes and it should allow signups eventually. You can also use a Google account. For both services, you can login without ever connecting to the actual game.
 
- -   Then, download one of the following branches below:
-   -  [Download master](https://github.com/AHAAAAAAA/PokemonGo-Map/archive/master.zip) (Stable builds)
-   -  [Download dev branch](https://github.com/AHAAAAAAA/PokemonGo-Map/archive/develop.zip) (Active development)
+ -   Then, download one the following branch:
+   -  [Dev branch](https://github.com/AHAAAAAAA/PokemonGo-Map/archive/develop.zip)
 
-The dev branch will have latest features from the development team, however it may be unstable at some times.
+The dev branch will have latest features from the development team, however it may be unstable at some times. It's required for the latest version of Pokelyzer.
  
  - Extract this zip file to any location.
  - There is a one-click setup for Windows. After you've installed Python, go into the Easy Setup folder and run setup.bat. This should install pip and the dependencies for you, and put your Google API key into the right place (follow [this](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key) wiki entry to obtain a API key)
@@ -52,111 +51,29 @@ Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you cr
 
  - You can now access the map by opening your browser to <http://localhost:5000>
 
-***Editing the Pokemon Go Map files to add to the Pokelyzer Database***
+***Getting Pokelyzer Set UP***
 
-In the repository (where Windows users have extracted the Pokemon Go Map
-files, go into the pogom directory and find the utils.py file. 
+ - Go to the directory just above the PokemonGo-Map folder and [install Node.js v4.X](https://nodejs.org/en/) using the installer on the home page
+ - Download the repo from [here](https://github.com/Brideau/pokelyzer/archive/master.zip) and extract it
+ - Open a terminal and type `cd \your\directory\`, replacing the directory with where you extracted the files
+ - Pull the repo and install the dependencies with:
+```bash
+npm install
+npm install -g bunyan
+```
+- Run using:
 
-In the `get_args()` function, after all the add_argument lines, add two more for `--pokel-pass` and `--pokel-era` as shown here:
+ ```sql
+ DB_NAME='pokemon_go' DB_USER='pokemon_go_role' DB_PASS='[YOUR PASS]' DB_PORT=5432 WS_PORT=9876 ERA=2  node app.js | bunyan -l info
+ ```
 
-    def get_args():
-    
-        [A bunch of stuff]
+Now run your PokemonGo-Map with the additional -wh parameter shown below:
 
-        parser.add_argument('--pokel-pass', help='Password for Pokelizer database')
-        parser.add_argument('--pokel-era', help='Current Migration Era',type=int, default=2)
+```
+ python runserver.py -a ptc -u [Your Username] -p [Your Password] -l "[Your Location]" -st 25 -H 0.0.0.0 -k [Your Google API key] -wh http://localhost:9876
+```
 
-This will allow us to pass in our database password when we start PokemonGo-Map so that we don't need to store a record of it. It will also label all the data with the current "Era", which is a period of time between major Pokemon Go changes, like the rearranging of all the nests that happened on July 29th.
+![Imgur](http://i.imgur.com/eY6UBPi.png)
 
-In a terminal type `pip install psycopg2`, or alternatively, use the Windows installer to install it: http://www.stickpeople.com/projects/python/win-psycopg/
-
-Next, go to the file customLog.py in the pogom directory. At the top, add a line to import the psycopg2 and random libraries:
-
-    from .utils import get_pokemon_name
-    from pogom.utils import get_args
-    from datetime import datetime
-    import psycopg2
-    import random
-
-Back in the customLog.py file, add the following lines after args =
-get_args(). It will create the cursor used to access the database:
-
-    conn = psycopg2.connect(dbname="pokemon_go", user="pokemon_go_role", password=args.pokel_pass, host="127.0.0.1")
-    conn.autocommit = True
-    cursor = conn.cursor()
-
-And add the following function at the bottom of the same file. This
-function transforms the data from each discovered Pokemon and stores it
-in the database. The database itself is equipped with triggers that
-automatically update all of the remaining columns not listed near the
-bottom of this function.
-
-
-    def logPokemonDb(p):
-        pokemon_id = int(p['pokemon_data']['pokemon_id'])
-        pokemon_name = get_pokemon_name(str(pokemon_id)).lower()
-    
-        last_modified_time = int(p['last_modified_timestamp_ms'])
-        time_until_hidden_ms = int(p['time_till_hidden_ms'])
-    
-        hidden_time_unix_s = int((p['last_modified_timestamp_ms'] + p['time_till_hidden_ms']) / 1000.0)
-        hidden_time_utc = datetime.utcfromtimestamp(hidden_time_unix_s)
-
-        encounter_id = str(p['encounter_id'])
-        spawnpoint_id = str(p['spawnpoint_id'])
-
-        longitude = float(p['longitude'])
-        latitude = float(p['latitude'])
-        longitude_jittered = longitude + (random.gauss(0, 0.3) - 0.15) * 0.0005
-        latitude_jittered = latitude + (random.gauss(0, 0.3) - 0.15) * 0.0005
-
-        pokemon_go_era = args.pokel_era
-
-        query =  "INSERT INTO spotted_pokemon (name, encounter_id, last_modified_time, time_until_hidden_ms, hidden_time_unix_s, hidden_time_utc, spawnpoint_id, longitude, latitude, pokemon_id, longitude_jittered, latitude_jittered, pokemon_go_era) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s) ON CONFLICT (encounter_id) DO UPDATE SET last_modified_time = EXCLUDED.last_modified_time, time_until_hidden_ms = EXCLUDED.time_until_hidden_ms, hidden_time_unix_s = EXCLUDED.hidden_time_unix_s, hidden_time_utc = EXCLUDED.hidden_time_utc;"
-
-        data = (pokemon_name, encounter_id, last_modified_time, time_until_hidden_ms, hidden_time_unix_s, hidden_time_utc, spawnpoint_id, longitude, latitude, pokemon_id, longitude_jittered, latitude_jittered, pokemon_go_era)
-
-        cursor.execute(query, data)
-   
-Open the models.py file in the pogom folder, and modify the line near
-the top that imports .customLog to import our new function:
-    
-    from .customLog import printPokemon, logPokemonDb
-
-Finally, find the `parse_map()` function in models.py, and
-put `logPokemonDb(p)` just under where it says `printPokemon(...)` in the
-cell loop. This will call our function any time a Pokemon is found.
-
-
-    def parse_map(map_dict, iteration_num, step, step_location):
-        pokemons = {}
-        pokestops = {}
-        gyms = {}
-        scanned = {}
-
-        cells = map_dict['responses']['GET_MAP_OBJECTS']['map_cells']
-        for cell in cells:
-            for p in cell.get('wild_pokemons', []):
-                d_t = datetime.utcfromtimestamp(
-                    (p['last_modified_timestamp_ms'] +
-                     p['time_till_hidden_ms']) / 1000.0)
-                printPokemon(p['pokemon_data']['pokemon_id'],p['latitude'],p['longitude'],d_t)
-                logPokemonDb(p)
-                pokemons[p['encounter_id']] = {
-                    'encounter_id': b64encode(str(p['encounter_id'])),
-                    'spawnpoint_id': p['spawnpoint_id'],
-                    'pokemon_id': p['pokemon_data']['pokemon_id'],
-                    'latitude': p['latitude'],
-                    'longitude': p['longitude'],
-                    'disappear_time': d_t
-                }
-
-    [More code...]
-    
-Now if you save everything and run the PokemonGo-Map server with
-the --pokel-pass parameter, it should start logging everything to your
-database!
-
-    python runserver.py -a ptc -u [YOUR USERNAME] -p [YOUR PASS] -l "45.95845 -66.662327" -st 25 -H 0.0.0.0 -k [YOUR GOOGLE MAPS KEY] --pokel-pass "[YOUR DB PASSWORD]" --pokel-era "2"
 
 If you go back into pgAdmin, right click the `spotted_pokemon` table and view the top 100 rows of data, you should see it being populated!
