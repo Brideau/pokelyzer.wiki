@@ -63,8 +63,14 @@ npm install -g bunyan
 ```
 - Run using:
 
- ```sql
- DB_NAME='pokemon_go' DB_USER='pokemon_go_role' DB_PASS='[YOUR PASS]' DB_PORT=5432 WS_PORT=9876 ERA=2  node app.js | bunyan -l info
+ ```bash
+set DB_NAME=pokemon_go
+set DB_USER=pokemon_go_role
+set DB_PASS=[YOUR PASS]
+set DB_PORT=5432
+set WS_PORT=9876
+set ERA=2
+node app.js
  ```
 
 Now run your PokemonGo-Map with the additional -wh parameter shown below:
