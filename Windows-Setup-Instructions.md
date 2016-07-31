@@ -68,6 +68,8 @@ In the `get_args()` function, after all the add_argument lines, add two more for
 
 This will allow us to pass in our database password when we start PokemonGo-Map so that we don't need to store a record of it. It will also label all the data with the current "Era", which is a period of time between major Pokemon Go changes, like the rearranging of all the nests that happened on July 29th.
 
+In a terminal type `pip install psycopg2`, or alternatively, use the Windows installer to install it: http://www.stickpeople.com/projects/python/win-psycopg/
+
 Next, go to the file customLog.py in the pogom directory. At the top, add a line to import the psycopg2 and random libraries:
 
     from .utils import get_pokemon_name
