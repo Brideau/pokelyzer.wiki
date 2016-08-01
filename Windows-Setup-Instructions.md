@@ -36,7 +36,11 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
 ***Pokemon Go Map installation – Note this has been taken from [here](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key)***
 
- - Download Python [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install. Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
+ - Download Python [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install. 
+
+ - Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"). Open a command prompt and go to the directory that it is installed in using `cd C:\Users\[Your Username]\Downloads` as an example.
+
+ - Type `python get-pip.py`and hit enter to start installing pip. When that's complete, type `'python -m pip install --upgrade pip` and to make sure this is the newest version available.
 
  - Download NodeJS [here](https://nodejs.org/en/download/) and install.
 
