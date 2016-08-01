@@ -71,19 +71,15 @@ Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you cr
 npm install
 npm install -g bunyan
 ```
-- Run using:
+- Set the required environment variables by either typing these lines one at a time, putting them in the sample `windowsBatch.bat` file and dragging it into the Command Prompt and hitting enter.
+
+- Next, run the Pokelyzer Webhood listener by using this command:
 
  ```bash
-set DB_NAME=pokemon_go
-set DB_USER=pokemon_go_role
-set DB_PASS=[YOUR PASS]
-set DB_PORT=5432
-set WS_PORT=9876
-set ERA=2
-node app.js
+node app.js | bunyan -l info
  ```
 
-Now run your PokemonGo-Map with the additional -wh parameter shown below:
+ - Finally, run your PokemonGo-Map with the additional -wh parameter shown below:
 
 ```
  python runserver.py -a ptc -u [Your Username] -p [Your Password] -l "[Your Location]" -st 25 -H 0.0.0.0 -k [Your Google API key] -wh http://localhost:9876
