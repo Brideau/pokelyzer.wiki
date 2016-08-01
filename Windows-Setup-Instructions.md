@@ -73,6 +73,15 @@ npm install -g bunyan
 ```
 - Set the required environment variables by either typing these lines one at a time, or editing the sample `windowsBatch.bat` file and dragging it into the Command Prompt and hitting enter.
 
+```
+set DB_NAME=pokemon_go
+set DB_USER=pokemon_go_role
+set DB_PASS=[Your Pass]
+set DB_PORT=5432
+set WS_PORT=9876
+set ERA=2
+```
+
 - Next, run the Pokelyzer Webhood listener by using this command:
 
  ```bash
