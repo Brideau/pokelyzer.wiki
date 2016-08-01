@@ -65,10 +65,8 @@ Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you cr
 
 ***Getting Pokelyzer Set Up***
 
- - Go to the directory just above the PokemonGo-Map folder and [install Node.js v4.X](https://nodejs.org/en/) using the installer on the home page
- - Download the repo from [here](https://github.com/Brideau/pokelyzer/archive/master.zip) and extract it
- - Open a terminal and type `cd \your\directory\`, replacing the directory with where you extracted the files
- - Pull the repo and install the dependencies with:
+ - Go to the directory just above the PokemonGo-Map folder and extract the repo from [here](https://github.com/Brideau/pokelyzer/archive/master.zip) in that location
+ - Open a terminal in that directory and install the dependencies with:
 ```bash
 npm install
 npm install -g bunyan
