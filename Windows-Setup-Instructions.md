@@ -71,7 +71,7 @@ Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you cr
 npm install
 npm install -g bunyan
 ```
-- Set the required environment variables by either typing these lines one at a time, putting them in the sample `windowsBatch.bat` file and dragging it into the Command Prompt and hitting enter.
+- Set the required environment variables by either typing these lines one at a time, or editing the sample `windowsBatch.bat` file and dragging it into the Command Prompt and hitting enter.
 
 - Next, run the Pokelyzer Webhood listener by using this command:
 
