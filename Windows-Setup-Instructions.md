@@ -46,16 +46,16 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
 _Note: The dev branch will have latest features from the development team, however it may be unstable at some times. It's required for the latest version of Pokelyzer._
  
- - Go into the Tools > Easy Setup folder and run setup.bat. This should install pip and the dependencies for you, and put your Google API key into the right place (follow [this](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key) wiki entry to obtain a API key). If  you spot an error telling you to go to <http://aka.ms/vcpython27>, do that and install the compiler from there, and then run the batch file again.
+ - Go into the Tools > Easy Setup folder and run setup.bat. This should install pip and the dependencies for you, and put your Google API key into the right place (follow [this](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key) wiki entry to obtain a API key). If  you spot an error telling you to go to <http://aka.ms/vcpython27>, do that and install the compiler from there, and then run the setup.bat file again.
 
- - From where ever you have extracted the Pokemon Go Map open a command prompt (usually by selecting File &gt; Open Command Prompt)
+ - From where ever you have extracted the Pokemon Go Map open a command prompt (usually by selecting File > Open Command Prompt)
  -  To start the server, run the following command:
     python runserver.py -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]"
 
 Or for Google account:
     python runserver.py -a google -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]"
 
-Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you created previously, and [LOCATION] with any location, for example Washington, D.C or latitude and longitude coordinates, such as `38.9072, 77.0369`.
+Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you created previously, and [LOCATION] with any location, for example Washington, D.C or latitude and longitude coordinates, such as `38.9072, 77.0369`. If you get an error like "No module named SomePackageName", type `pip install SomePackageName` and then try to run the server again. Repeat until all the errors go away.
 
  - Additionally, you can change the 10 after -st to any number. This number indicates the number of steps away from your location it should look, higher numbers being farther.
 
