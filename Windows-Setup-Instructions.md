@@ -20,7 +20,7 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
 - Double click the item titled `PostgreSQL 9.5`to connect to the database server.
 
-- On “Login Roles” right click and select “New Login Role”. In “Role name” type “pokemon_go_role” then select “Role privileges” along the top. Make sure all available check boxes are selected on this time then select “OK”.
+- On “Login Roles” right click and select “New Login Role”. In “Role name” type “pokemon_go_role” and go to the "Definitions" tab to set the password. Finally, select “Role privileges” along the top and sure all available check boxes are selected on this time then select “OK”.
 
 - On “Databases” right click and select “New Database…”. In name type “pokemon_go” and select the owner as “pokemon_go_role”. Go to the definition tab and for "Encoding" select UTF8 and click OK.
 
@@ -36,11 +36,9 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
 ***Pokemon Go Map installation – Note this has been taken from [here](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key)***
 
-
  - Download Python [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install. Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
 
  - Download NodeJS [here](https://nodejs.org/en/download/) and install.
-
 
  - Create a Pokemon Club account [on their official website](https://www.pokemon.com/us/pokemon-trainer-club/login) to be used by the program to search for Pokemon. This generally shouldn't be the same as your main Trainer account you personally use. As of 7/21/2016 this page is unavailable most of the time, refresh the page every 5-10 minutes and it should allow signups eventually. You can also use a Google account. For both services, you can login without ever connecting to the actual game.
 
