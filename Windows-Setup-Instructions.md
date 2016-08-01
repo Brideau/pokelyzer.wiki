@@ -8,7 +8,9 @@
 
  - Save the file.
 
- - The version of PostgreSql allows us to add to the package easily via an inbuilt application stack builder. Go to “All Programs” select PostgreSql and select “Application Stack Builder” then select your database from the drop down menu. Click on the expand button beside “Spatial Extensions” and select the most appropriate PostGIS bundle for your operation system (32bit/64bit)
+ - The version of PostgreSql allows us to add to the package easily via an inbuilt application stack builder. Go to “All Programs” select PostgreSql and select “Application Stack Builder” then select your database from the drop down menu and click Next.
+
+ - Click on the expand button beside “Spatial Extensions” and select the most appropriate PostGIS bundle for your operation system (v2.2.2 32bit or 64bit) and click next and complete the installation.
 
  - Next open “PgAdmin III” from “All Programs”. On “Login Roles” right click and select “New Login Role”. In “Role name” type “pokemon_go_role” then select “Role privileges” along the top. Make sure all available check boxes are selected on this time then select “OK”.
 
