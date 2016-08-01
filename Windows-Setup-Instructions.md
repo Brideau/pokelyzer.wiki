@@ -55,13 +55,15 @@ _Note: The dev branch will have latest features from the development team, howev
 Or for Google account:
     python runserver.py -a google -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]"
 
-Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you created previously, and [LOCATION] with any location, for example Washington, D.C or latitude and longitude coordinates, such as `38.9072, 77.0369`. If you get an error like "No module named SomePackageName", type `pip install SomePackageName` and then try to run the server again. Repeat until all the errors go away.
+Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you created previously, and [LOCATION] with any location, for example Washington, D.C or latitude and longitude coordinates, such as `38.9072, 77.0369`. 
 
- - Additionally, you can change the 10 after -st to any number. This number indicates the number of steps away from your location it should look, higher numbers being farther.
+**If you get an error like "No module named SomePackageName"**, type `pip install SomePackageName` and then try to run the server again. Repeat until all the errors go away. **If you get a message saying  "Please run grunt build"**, simply run `npm install`, which itself runs "grunt build" behind the scenes and takes care of that for you. It may take a few minutes to run.
 
- - You can now access the map by opening your browser to <http://localhost:5000>
+ - Additionally, you can change the 10 after -st to any number. This number indicates the number of steps away from your location it should look, higher numbers being farther. The higher the number, the longer it takes, however.
 
-***Getting Pokelyzer Set UP***
+ - You can now access the map by opening your browser to <http://localhost:5000>. Once you've confirmed it works, hit ctrl-c to exit it for now.
+
+***Getting Pokelyzer Set Up***
 
  - Go to the directory just above the PokemonGo-Map folder and [install Node.js v4.X](https://nodejs.org/en/) using the installer on the home page
  - Download the repo from [here](https://github.com/Brideau/pokelyzer/archive/master.zip) and extract it
