@@ -16,15 +16,15 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
 - [Download the newest version of pgAdmin 3](https://www.pgadmin.org/download/windows.php) and install it. 
 
- - Once installed open “PgAdmin III” from “All Programs”. On “Login Roles” right click and select “New Login Role”. In “Role name” type “pokemon_go_role” then select “Role privileges” along the top. Make sure all available check boxes are selected on this time then select “OK”.
+- Once installed open “PgAdmin III” from “All Programs”. On “Login Roles” right click and select “New Login Role”. In “Role name” type “pokemon_go_role” then select “Role privileges” along the top. Make sure all available check boxes are selected on this time then select “OK”.
 
- - On “Databases” right click and select “New Database…”. In name type “pokemon_go” and select the owner as “pokemon_go_role”. Go to the definition tab and for "Encoding" select UTF8.
+- On “Databases” right click and select “New Database…”. In name type “pokemon_go” and select the owner as “pokemon_go_role”. Go to the definition tab and for "Encoding" select UTF8.
 
- - Right click the newly created database and select “Restore…” Download the [pokemon_go_db_backup.tar file](https://github.com/Brideau/pokelyzer/raw/master/pokemon_go_db_backup.tar) from the [Pokelyzer Github repo](<https://github.com/Brideau/pokelyzer>).
+- Right click the newly created database and select “Restore…” Download the [pokemon_go_db_backup.tar file](https://github.com/Brideau/pokelyzer/raw/master/pokemon_go_db_backup.tar) from the [Pokelyzer Github repo](<https://github.com/Brideau/pokelyzer>).
 
- - Now for the final check go through the pokemon_go database tree to check that there are 5 tables (pokemon_go > Schemas > public > Tables).
+- Now for the final check go through the pokemon_go database tree to check that there are 5 tables (pokemon_go > Schemas > public > Tables).
 
- - That’s the database setup.
+- That’s the database setup.
 
 ***Pokemon Go Map installation – Note this has been taken from [here](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key)***
 
