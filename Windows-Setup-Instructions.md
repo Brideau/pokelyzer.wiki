@@ -30,7 +30,7 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
 - Click Restore and wait a moment, and you should get a `Process returned exit code 0` message.
 
-- Now for the final check go through the pokemon_go database tree to check that there are 5 tables (pokemon_go > Schemas > public > Tables).
+- Now for the final check go through the pokemon_go database tree to check that there are 6 tables (pokemon_go > Schemas > public > Tables): _meta, date_dimension, pokemon_info, spatial_ref_sys, spotted_pokemon, and time_dimension.
 
 - That’s the database setup.
 
