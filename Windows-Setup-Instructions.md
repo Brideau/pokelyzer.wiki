@@ -42,7 +42,7 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
  - Type `python get-pip.py`and hit enter to start installing pip. When that's complete, type `'python -m pip install --upgrade pip` and to make sure this is the newest version available.
 
- - Download NodeJS [here](https://nodejs.org/en/download/) and install.
+ - Download the LTS version of NodeJS [here](https://nodejs.org/en/download/) and install. When complete, if you still have your command prompt open, close it and open it again.
 
  - Create a Pokemon Club account [on their official website](https://www.pokemon.com/us/pokemon-trainer-club/login) to be used by the program to search for Pokemon. This generally shouldn't be the same as your main Trainer account you personally use. As of 7/21/2016 this page is unavailable most of the time, refresh the page every 5-10 minutes and it should allow signups eventually. You can also use a Google account. For both services, you can login without ever connecting to the actual game.
 
