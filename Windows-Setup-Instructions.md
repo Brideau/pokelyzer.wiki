@@ -2,7 +2,7 @@
 
  - First things first install PostgreSql from this [link](http://www.enterprisedb.com/products-services-training/pgdownload%23windows). Install version 9.5.3 selecting either Win x86-32 or Win x86-64 depending if you are 32 bit or 64 bit windows.
 
- - Go to the location where you installed PostgreSql and goto the data directory (default is `C:\\Program Files\\PostgreSQL\\9.5\\data` ) From there right click `pg_hba.conf` and select “Open With...” then select notepad. At the bottom of the file add:
+ - Go to the location where you installed PostgreSql and goto the data directory (default is `C:\Program Files\PostgreSQL\9.5\data` ) From there right click `pg_hba.conf` and select “Open With...” then select notepad. At the bottom of the file add:
 
     host all all \[YOUR IP ADDRESS\]/32 md5
 
