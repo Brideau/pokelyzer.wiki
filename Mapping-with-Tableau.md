@@ -38,17 +38,17 @@ Open Tableau and select PostgreSQL from the left sidebar and put in your credent
 
 <div align="center"><img src="http://i.imgur.com/tBAY16P.png" width="400"></div>
 
-On the next screen, drag the `spotted_pokemon` table into the center area first, followed by the `date_dimension` and `time_dimension` tables. The result should look like this:
+On the next screen, drag the `spotted_pokemon` table into the center area first, followed by the `date_dimension`, `time_dimension` and `pokemon_info` tables. The result should look like this:
 
-![Initial Tableau setup](http://i.imgur.com/zKRnkxH.png)
+![Initial Tableau setup](http://imgur.com/py0B0QZ.png)
 
 Now click each of the pairs of circles that connect the tables and choose Left Join for both:
 
-![Left join](http://i.imgur.com/7YMAAyW.png)
+![Left join](http://imgur.com/m1c3vgV.png)
 
 When you're done, click Update Now and wait while the data loads. The table should look like this when you're done:
 
-![Update Now](http://i.imgur.com/xDZAtZ2.png)
+![Update Now](http://imgur.com/I2jjHFP)
 
 Since Tableau doesn't have direct support for geospatial data objects, we're going to hide the columns that have that kind of data. Scroll right on the table until you find the `Geo Point` and `Geo Point Jittered` columns. Hover over their column headers, select the arrow in the top right, and click hide:
 
