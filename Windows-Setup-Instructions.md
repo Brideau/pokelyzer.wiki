@@ -65,7 +65,7 @@ Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you cr
 
 ***Getting Pokelyzer Set Up***
 
- - Go to the directory just above the PokemonGo-Map folder and extract the repo from [here](https://github.com/Brideau/pokelyzer/archive/master.zip) in that location
+ - Go to the parent directory of the PokemonGo-Map folder and extract the repo from [here](https://github.com/Brideau/pokelyzer/archive/master.zip) in that location
  - Open a terminal in that directory and install the dependencies with:
 ```bash
 npm install
