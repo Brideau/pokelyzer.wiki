@@ -48,7 +48,7 @@ Now click each of the pairs of circles that connect the tables and choose Left J
 
 When you're done, click Update Now and wait while the data loads. The table should look like this when you're done:
 
-![Update Now](http://imgur.com/I2jjHFP)
+![Update Now](http://imgur.com/I2jjHFP.png)
 
 Since Tableau doesn't have direct support for geospatial data objects, we're going to hide the columns that have that kind of data. Scroll right on the table until you find the `Geo Point` and `Geo Point Jittered` columns. Hover over their column headers, select the arrow in the top right, and click hide:
 
