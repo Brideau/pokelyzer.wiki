@@ -99,12 +99,11 @@ Once that's ready, open a new terminal screen and go to the directory where you 
 git clone https://github.com/Brideau/pokelyzer
 cd ./pokelyzer
 npm install
-sudo npm install -g bunyan
 ```
 - Run using:
 
  ```sql
- DB_NAME='pokemon_go' DB_USER='pokemon_go_role' DB_PASS='[YOUR PASS]' DB_PORT=5432 WS_PORT=9876 ERA=2  node app.js | bunyan -l info
+ DB_NAME='pokemon_go' DB_USER='pokemon_go_role' DB_PASS='[YOUR PASS]' DB_PORT=5432 WS_PORT=9876 ERA=2  node app.js
  ```
 
 Now run your PokemonGo-Map with the additional -wh parameter shown below:
