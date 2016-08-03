@@ -97,3 +97,7 @@ node app.js
 
 
 If you go back into pgAdmin, right click the `spotted_pokemon` table and view the top 100 rows of data, you should see it being populated!
+
+### Language Extensions
+
+Pokelyzer also includes language patches for translating Pokemon names into various languages. Following setup, execute the SQL patch of your choice from the language_patches folder.
