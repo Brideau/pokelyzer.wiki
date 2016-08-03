@@ -69,7 +69,6 @@ Replacing `[USERNAME]` and `[PASSWORD]` with the Pokemon Club credentials you cr
  - Open a terminal in that directory and install the dependencies with:
 ```bash
 npm install
-npm install -g bunyan
 ```
 - Set the required environment variables by either typing these lines one at a time, or editing the sample `windowsBatch.bat` file and dragging it into the Command Prompt and hitting enter.
 
@@ -82,10 +81,10 @@ set WS_PORT=9876
 set ERA=2
 ```
 
-- Next, run the Pokelyzer Webhood listener by using this command:
+- Next, run the Pokelyzer Webhook listener by using this command:
 
  ```bash
-node app.js | bunyan -l info
+node app.js
  ```
 
  - Finally, run your PokemonGo-Map with the additional -wh parameter shown below:
