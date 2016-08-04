@@ -1,5 +1,3 @@
-**Note: Many thanks to [Matteng0](https://www.reddit.com/user/Matteng0/) for putting this together!**
-
  - First things first install PostgreSql from this [link](http://www.enterprisedb.com/products-services-training/pgdownload%23windows). Install version 9.5.3 selecting either Win x86-32 or Win x86-64 depending if you are 32 bit or 64 bit windows.
 
  - Go to the location where you installed PostgreSql and goto the data directory (default is `C:\Program Files\PostgreSQL\9.5\data` ) From there right click `pg_hba.conf` and select “Open With...” then select notepad. At the bottom of the file add:
@@ -101,3 +99,5 @@ If you go back into pgAdmin, right click the `spotted_pokemon` table and view th
 ### Language Extensions
 
 Pokelyzer also includes language patches for translating Pokemon names into various languages. Following setup, execute the SQL patch of your choice from the language_patches folder.
+
+**Many thanks to [Matteng0](https://www.reddit.com/user/Matteng0/) for putting this together**
