@@ -135,3 +135,5 @@ If you go back into pgAdmin, right click the `spotted_pokemon` table and view th
 ### Language Extensions
 
 Pokelyzer also includes language patches for translating Pokemon names into various languages. Following setup, execute the SQL patch of your choice from the language_patches folder.
+
+**A big thank you to [/u/fernando_azambuja](https://www.reddit.com/user/fernando_azambuja) for putting this tutorial together.**
