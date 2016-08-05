@@ -31,7 +31,13 @@ Once you have that, edit your `postgresql.conf` file, and change the timezone pa
 ```
  sudo nano /etc/postgresql/9.5/main/postgresql.conf
 ```
+![Timezone](http://imgur.com/2thy352.png)
 
+Save, and restart your database.
+
+```sudo /etc/init.d/postgresql restart```
+
+Now connect to your database again with pgAdmin, and this time run the [2016-08-05-timezonePatch.sql patch](). This file adds new columns to support your local time zone, and in addition cleans up some old functions, adds to indexes to improve performance, and fixes two earlier bugs where the `encounter_id` field was not properly decoded, and where the unix time was not properly converted to UTC time.
 
 ### Aug 3, 2016
 
