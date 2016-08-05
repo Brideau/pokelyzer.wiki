@@ -4,7 +4,7 @@
   - [Apple OS X Setup](https://github.com/Brideau/pokelyzer/wiki/Apple-OS-X-Setup)
  - **Patches and Fixes**
   - [Applying Patches](https://github.com/Brideau/pokelyzer/wiki/Patches)
-  - [Fixing Timezones](https://github.com/Brideau/pokelyzer/wiki/Fixing-Your-Timezone-After-and-Install-or-Patch)
+  - [Fixing Timezones](https://github.com/Brideau/pokelyzer/wiki/Fixing-Your-Timezone-After-an-Install-or-Patch)
  - **Using with Tableau**
   - [Mapping](https://github.com/Brideau/pokelyzer/wiki/Mapping-with-Tableau)
   - [Dimensions and Online Hosting](https://github.com/Brideau/pokelyzer/wiki/Dimensions-and-Online-Hosting)
