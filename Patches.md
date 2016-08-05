@@ -37,7 +37,9 @@ Save, and restart your database.
 
 ```sudo /etc/init.d/postgresql restart```
 
-Now connect to your database again with pgAdmin, and this time run the [2016-08-05-timezonePatch.sql patch](). This file adds new columns to support your local time zone, and in addition cleans up some old functions, adds to indexes to improve performance, and fixes two earlier bugs where the `encounter_id` field was not properly decoded, and where the unix time was not properly converted to UTC time.
+Now connect to your database again with pgAdmin, and this time run the [2016-08-05-timezonePatch.sql patch](https://github.com/Brideau/pokelyzer/blob/master/patches/2016-08-05-timezonePatch.sql). This file adds new columns to support your local time zone, and in addition cleans up some old functions, adds to indexes to improve performance, and fixes two earlier bugs where the `encounter_id` field was not properly decoded, and where the unix time was not properly converted to UTC time.
+
+If you're using Tableau or PowerBI, you can now replace the `date_dimension` and `time_dimension` tables with the `date_dimension_local` and `time_dimension_local` tables, and use your local timezone.
 
 ### Aug 3, 2016
 
