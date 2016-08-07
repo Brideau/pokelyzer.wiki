@@ -96,9 +96,9 @@ Now just click restore, and everything should go smoothly! Check that everything
 
 ~~To do any analysis, we'll need data. When I made this, I already had a PokemonGo-Map server running for my city and it was working quite well, so I chose that. If you have some programming chops and would like to use some other way to access their Pokemon Go API to get the data you need, feel free to do that as well - just have a look at the `app.js` file for the data that's expected until I get this better documented.~~
 
-Then clone the PokemonGo-Map repository from Github. We'll be using the _develop_ branch because it includes some of the new features we need.
+Then clone this branch of PokemonGo-Map repository from Github (a pull request is pending on the main repo):
 
-`git clone -b develop https://github.com/PokemonGoMap/PokemonGo-Map.git`
+`git clone -b patch-1 https://github.com/Brideau/PokemonGo-Map/`
 
 Change directories to the Pokemon-Go repository you just downloaded and follow their instructions for getting things working before continuing: [https://github.com/PokemonGoMap/PokemonGo-Map/wiki](https://github.com/PokemonGoMap/PokemonGo-Map/wiki)
 
