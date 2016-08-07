@@ -82,9 +82,9 @@ To get started, make sure you have git installed on your server.
 
     sudo apt-get install git
 
-Then clone the PokemonGo-Map develop repository from Github:
+Then clone this branch of PokemonGo-Map repository from Github (a pull request is pending on the main repo):
 
-`git clone -b develop https://github.com/PokemonGoMap/PokemonGo-Map.git`
+`git clone -b patch-1 https://github.com/Brideau/PokemonGo-Map/`
 
 Change directories to the Pokemon-Go repository you just downloaded and follow their instructions for getting things working before continuing: [https://github.com/PokemonGoMap/PokemonGo-Map/wiki](https://github.com/PokemonGoMap/PokemonGo-Map/wiki)
 
