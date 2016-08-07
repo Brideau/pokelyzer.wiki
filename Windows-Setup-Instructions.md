@@ -32,7 +32,7 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
 - That’s the database setup.
 
-***Pokemon Go Map installation – Note this has been taken from [here](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key)***
+***Pokemon Go Map installation – Note this has been taken from [here](https://github.com/PokemonGoMap/PokemonGo-Map/wiki/Google-Maps-API-Key)***
 
  - Download Python [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install. 
 
@@ -40,11 +40,11 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
  - Create a Pokemon Club account [on their official website](https://www.pokemon.com/us/pokemon-trainer-club/login) to be used by the program to search for Pokemon. This generally shouldn't be the same as your main Trainer account you personally use. As of 7/21/2016 this page is unavailable most of the time, refresh the page every 5-10 minutes and it should allow signups eventually. You can also use a Google account. For both services, you can login without ever connecting to the actual game.
 
-- Then, download one the following branch of PokemonGo-Map, which we'll be using to get data for Pokelyzer: [Dev branch](https://github.com/AHAAAAAAA/PokemonGo-Map/archive/develop.zip). Extract it into the folder of you choice, but try to make sure there are no spaces in the name of any folder in its path (e.g. C:/Users/Name/This Has Spaces And Is Bad/PokemonGo-Map)
+- Then, download one the following branch of PokemonGo-Map, which we'll be using to get data for Pokelyzer: [Master branch](https://github.com/PokemonGoMap/PokemonGo-Map/archive/master.zip). Extract it into the folder of you choice, but try to make sure there are no spaces in the name of any folder in its path (e.g. C:/Users/Name/This Has Spaces And Is Bad/PokemonGo-Map)
 
 _Note: The dev branch will have latest features from the development team, however it may be unstable at some times. It's required for the latest version of Pokelyzer._
  
- - Go into the Tools > Easy Setup folder and run setup.bat. This should install pip and the dependencies for you, and put your Google API key into the right place (follow [this](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key) wiki entry to obtain a API key). If  you spot an error telling you to go to <http://aka.ms/vcpython27>, do that and install the compiler from there, and then run the setup.bat file again.
+ - Go into the Tools > Easy Setup folder and run setup.bat. This should install pip and the dependencies for you, and put your Google API key into the right place (follow [this](https://github.com/PokemonGoMap/PokemonGo-Map/wiki/Google-Maps-API-Key) wiki entry to obtain a API key). If  you spot an error telling you to go to <http://aka.ms/vcpython27>, do that and install the compiler from there, and then run the setup.bat file again.
 
  - From where ever you have extracted the Pokemon Go Map open a command prompt (usually by selecting File > Open Command Prompt)
  -  To start the server, run the following command:
