@@ -40,7 +40,7 @@ host     all      all \[YOUR IP ADDRESS\]/32      md5
 
  - Create a Pokemon Club account [on their official website](https://www.pokemon.com/us/pokemon-trainer-club/login) to be used by the program to search for Pokemon. This generally shouldn't be the same as your main Trainer account you personally use. As of 7/21/2016 this page is unavailable most of the time, refresh the page every 5-10 minutes and it should allow signups eventually. You can also use a Google account. For both services, you can login without ever connecting to the actual game.
 
-- Then, download one the following branch of PokemonGo-Map, which we'll be using to get data for Pokelyzer: [Develop branch](https://github.com/PokemonGoMap/PokemonGo-Map/archive/develop.zip). Extract it into the folder of you choice, but try to make sure there are no spaces in the name of any folder in its path (e.g. C:/Users/Name/This Has Spaces And Is Bad/PokemonGo-Map)
+- Then, download one the following branch of PokemonGo-Map, which we'll be using to get data for Pokelyzer: [Develop branch](https://github.com/Brideau/PokemonGo-Map/archive/patch-1.zip). Extract it into the folder of you choice, but try to make sure there are no spaces in the name of any folder in its path (e.g. C:/Users/Name/This Has Spaces And Is Bad/PokemonGo-Map)
 
 _Note: The dev branch will have latest features from the development team, however it may be unstable at some times. It's required for the latest version of Pokelyzer._
  
