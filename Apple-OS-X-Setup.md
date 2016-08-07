@@ -98,9 +98,9 @@ Now just click restore, and everything should go smoothly! Check that everything
 
 Then clone the PokemonGo-Map repository from Github. We'll be using the _develop_ branch because it includes some of the new features we need.
 
-`git clone -b develop https://github.com/AHAAAAAAA/PokemonGo-Map.git`
+`git clone https://github.com/PokemonGoMap/PokemonGo-Map.git`
 
-Change directories to the Pokemon-Go repository you just downloaded and follow their instructions for getting things working before continuing: [https://github.com/AHAAAAAAA/PokemonGo-Map/wiki](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki)
+Change directories to the Pokemon-Go repository you just downloaded and follow their instructions for getting things working before continuing: [https://github.com/PokemonGoMap/PokemonGo-Map/wiki](https://github.com/PokemonGoMap/PokemonGo-Map/wiki)
 
 If you have some trouble with this, don't worry, it didn't go very smoothly for me on one of my machines either. Work through any issues until you successfully get it working and displaying a map for your area, and then shut it down.
 
