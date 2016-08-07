@@ -6,3 +6,4 @@ In the other pages of this wiki, we'll walk through how to get it up and running
 
 * [Ubuntu Setup Instructions](https://github.com/Brideau/pokelyzer/wiki/Ubuntu-Setup-Instructions)
 * [Windows Setup Instructions](https://github.com/Brideau/pokelyzer/wiki/Windows-Setup-Instructions)
+* [Apple OS X Setup](https://github.com/Brideau/pokelyzer/wiki/Apple-OS-X-Setup)
