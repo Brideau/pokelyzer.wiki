@@ -1,5 +1,13 @@
 Before you try to do recent tutorials or install new versions of the webhook listener, please install all patches **since your installation date**.
 
+### Aug 7, 2016
+
+This patch adds a column that specifies whether a Pokemon spawn was the result of a lure or not. Simply run this SQL and get the latest version of the webhook listener via a `git pull` or downloading the latest zip file:
+
+```
+ALTER TABLE public.spotted_pokemon ADD COLUMN lured text DEFAULT 'unknown';
+```
+
 ### Aug 5, 2016
 
 This one is the biggest patch yet, and it both fixes bugs and adds support for local time zones. Before you apply it, I recommend backing up your database. A quick way to do that from pgAdmin is to run the following command first to disconnect any active connections from your database:
