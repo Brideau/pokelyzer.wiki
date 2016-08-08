@@ -82,9 +82,9 @@ To get started, make sure you have git installed on your server.
 
     sudo apt-get install git
 
-Then clone this branch of PokemonGo-Map repository from Github (a pull request is pending on the main repo):
+Then clone the develop branch of the PokemonGo-Map repository from Github:
 
-`git clone -b patch-1 https://github.com/Brideau/PokemonGo-Map/`
+`git clone -b develop https://github.com/PokemonGoMap/PokemonGo-Map/`
 
 Change directories to the Pokemon-Go repository you just downloaded and follow their instructions for getting things working before continuing: [https://github.com/PokemonGoMap/PokemonGo-Map/wiki](https://github.com/PokemonGoMap/PokemonGo-Map/wiki)
 
@@ -103,7 +103,7 @@ npm install
 - Run using:
 
  ```sql
- DB_NAME='pokemon_go' DB_USER='pokemon_go_role' DB_PASS='[YOUR PASS]' DB_PORT=5432 WS_PORT=9876 ERA=2  node app.js
+ DB_NAME='pokemon_go' DB_USER='pokemon_go_role' DB_PASS='[YOUR PASS]' DB_PORT=5432 WS_PORT=9876 ERA=3  node app.js
  ```
 
 Now run your PokemonGo-Map with the additional -wh parameter shown below:
