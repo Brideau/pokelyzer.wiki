@@ -5,6 +5,8 @@
  - **Patches and Fixes**
   - [Applying Patches](https://github.com/Brideau/pokelyzer/wiki/Patches)
   - [Fixing Timezones](https://github.com/Brideau/pokelyzer/wiki/Fixing-Your-Timezone-After-an-Install-or-Patch)
+ - **Advanced Configuration**
+  - [Multiple Time Zone Support](https://github.com/Brideau/pokelyzer/wiki/Running-Multiple-Database-Instances-for-Different-Time-Zones)
  - **Using with Tableau**
   - [Mapping](https://github.com/Brideau/pokelyzer/wiki/Mapping-with-Tableau)
   - [Dimensions and Online Hosting](https://github.com/Brideau/pokelyzer/wiki/Dimensions-and-Online-Hosting)
